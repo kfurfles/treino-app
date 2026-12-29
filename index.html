@@ -138,103 +138,9 @@ h1 { font-size: 28px; margin: 0 0 16px; }
 <div id="app"></div>
 <div class="toast" id="toast"></div>
 <script>
-const yt = (q) => 'https://www.youtube.com/results?search_query=' + q;
-const ex = (name, url, sets, reps, how, alt) => ({ name, url, sets, reps, how, alt });
-const BARRA = ['Barra fixa', 'https://www.youtube.com/watch?v=Y3ntNsIS2Q8'];
-const REMADA = { name: 'remada invertida', url: 'https://www.youtube.com/watch?v=GdyhjXlxE-U' };
-
-const WORKOUTS = {
-  A: {
-    name: 'Treino A', day: 'Segunda', focus: 'Empurrar + pernas + core',
-    sections: [
-      { title: 'Aquecimento', rest: '2 voltas, sem pausa', items: [
-        ex('Corrida com joelhos altos', yt('high+knees+exercise'), 2, '40 s', 'Coxa até a linha do quadril, braços bombeando.'),
-        ex('Agachamento abre e fecha', yt('squat+jacks+exercise'), 2, '40 s', 'Salta abrindo os pés e cai em agachamento médio.'),
-        ex('Chutes frontais de perna estendida', yt('frankenstein+kicks+exercise'), 2, '40 s', 'Pequenos saltos chutando a perna reta à frente.'),
-      ]},
-      { title: 'Força', rest: '60–90 s entre séries', items: [
-        ex('Flexão de braço', 'https://www.youtube.com/watch?v=IODxDxX7oi4', 3, '8–12', 'Corpo reto da cabeça aos calcanhares. Fez 12 em todas? Pés numa cadeira. Cansou antes de 8? Joelhos no chão.'),
-        ex(...BARRA, 3, '5–8', 'Sem barra: remada deitado sob uma mesa firme.', REMADA),
-        ex('Flexão aberta', yt('wide+push+up+tutorial'), 3, '8–12', 'Mãos bem além dos ombros, peito desce entre elas.'),
-        ex('Flexão pike (em V)', 'https://www.youtube.com/watch?v=x7_I5SUAd00', 3, '8–10', 'Quadril alto, cabeça desce entre as mãos.'),
-        ex('Mergulho no banco', 'https://www.youtube.com/watch?v=l41SoWZiowI', 3, '8–12', 'Mãos num banco ou cadeira firme atrás de você.'),
-        ex('Agachamento livre', 'https://www.youtube.com/watch?v=xqvCmoLULNY', 3, '15–20', 'Coxa paralela ao chão, peso nos calcanhares.'),
-        ex('Avanço (afundo)', 'https://www.youtube.com/watch?v=wrwwXE_x-pQ', 3, '10–12 por perna', 'Joelho da frente sobre o tornozelo, tronco reto.'),
-        ex('Ponte de glúteo', 'https://www.youtube.com/watch?v=wPM8icPu6H8', 3, '15–20', 'Deitado, sobe o quadril e aperta o glúteo no alto.'),
-      ]},
-      { title: 'Core', rest: '30–45 s entre séries', items: [
-        ex('Elevação de pernas sentado', yt('seated+leg+raises+abs'), 3, '10–15', 'Mãos no chão atrás, pernas retas sobem em V.'),
-        ex('Recolhimento e extensão', yt('seated+in+and+outs+abs'), 3, '12–15', 'Joelhos ao peito e estica, pés sem tocar o chão.'),
-        ex('Prancha', 'https://www.youtube.com/watch?v=ASdvN_XEl_c', 3, '30–45 s', 'Antebraços no chão, quadril alinhado.'),
-      ]},
-    ],
-  },
-  B: {
-    name: 'Treino B', day: 'Quarta', focus: 'Puxar + potência + abdômen',
-    note: 'Pernas cansadas do boxe? Troque os saltos por agachamento e avanço sem salto.',
-    sections: [
-      { title: 'Aquecimento', rest: '2 voltas, sem pausa', items: [
-        ex('Joelhos altos com mãos sob a perna', yt('high+knees+clap+under+leg'), 2, '40 s', 'Junta as mãos por baixo da coxa que sobe.'),
-        ex('Joelhada frontal com puxada de braços', yt('standing+knee+drive+arms+pull+down+exercise'), 2, '40 s', 'Braços no alto descem até o joelho que sobe.'),
-        ex('Oblíquo em pé cotovelo-joelho', yt('standing+oblique+crunch+elbow+to+knee'), 2, '40 s', 'Mãos na cabeça, joelho sobe pela lateral até o cotovelo.'),
-      ]},
-      { title: 'Força', rest: '60–90 s entre séries', items: [
-        ex(...BARRA, 3, '5–8', 'Desce devagar, em 2–3 segundos.', REMADA),
-        ex('Flexão fechada', yt('close+grip+push+up+tutorial'), 3, '8–12', 'Mãos próximas, cotovelos colados ao corpo.'),
-        ex('Prancha para flexão', 'https://www.youtube.com/watch?v=56vUOad6Irs', 3, '10', 'Da prancha de antebraço sobe para as mãos, um braço por vez, e volta.'),
-        ex('Extensão de tríceps no solo (sphinx)', yt('sphinx+push+up+triceps'), 3, '8–10', 'Antebraços no chão; empurra as palmas até esticar os braços.'),
-        ex('Agachamento com salto', yt('jump+squat+tutorial'), 3, '10–12', 'Aterrissa suave e já desce para o próximo.'),
-        ex('Afundo com salto', yt('jumping+lunges+tutorial'), 3, '8 por perna', 'Troca as pernas no ar, cai na ponta dos pés.'),
-        ex('Agachamento sumô com toque no chão', yt('sumo+squat+floor+touch'), 3, '15', 'Base larga, uma mão toca o chão a cada descida, alternando.'),
-        ex('Elevação de panturrilha', 'https://www.youtube.com/watch?v=gwLzBJYoWlI', 3, '20', 'Num degrau, desce o calcanhar e sobe na ponta.'),
-      ]},
-      { title: 'Core', rest: '30–45 s entre séries', items: [
-        ex('Tesoura curta sentado', yt('seated+flutter+kicks'), 3, '30', 'Tronco inclinado, pernas retas batendo rápido sem tocar o chão.'),
-        ex('Tesoura ampla sentado', yt('seated+scissor+kicks+abs'), 3, '20', 'Uma perna sobe quase a 90°, a outra desce, alternando.'),
-        ex('Grupado oblíquo sentado', yt('seated+oblique+knee+tucks'), 3, '12 por lado', 'Joelhos ao peito com leve giro para um lado.'),
-        ex('Russian twist', 'https://www.youtube.com/watch?v=JyUqwkVpsi8', 3, '15 por lado', 'Gira o tronco de um lado ao outro.'),
-      ]},
-    ],
-  },
-  C: {
-    name: 'Treino C', day: 'Sexta', focus: 'Força unilateral + core rotacional',
-    note: 'Exercícios 12 e 13: use duas garrafas d\'água em pé como obstáculo.',
-    sections: [
-      { title: 'Aquecimento', rest: '2 voltas, sem pausa', items: [
-        ex('Polichinelo', yt('jumping+jacks+tutorial'), 2, '40 s', ''),
-        ex('Corrida com joelhos altos', yt('high+knees+exercise'), 2, '40 s', ''),
-        ex('Agachamento abre e fecha', yt('squat+jacks+exercise'), 2, '40 s', ''),
-      ]},
-      { title: 'Força', rest: '60–90 s entre séries', items: [
-        ex('Flexão de braço', 'https://www.youtube.com/watch?v=IODxDxX7oi4', 3, '8–12', 'Tente descer em 3 segundos.'),
-        ex(...BARRA, 3, '5–8', 'Mesma variação de segunda e quarta.', REMADA),
-        ex('Flexão pike (em V)', 'https://www.youtube.com/watch?v=x7_I5SUAd00', 3, '8–10', 'Quadril alto, cabeça entre as mãos.'),
-        ex('Mergulho no banco', 'https://www.youtube.com/watch?v=l41SoWZiowI', 3, '8–12', 'Ombros longe das orelhas.'),
-        ex('Flexão sobre os punhos fechados', yt('knuckle+push+up+tutorial'), 3, '8', 'Nós dos dedos no chão, em cima de uma toalha.'),
-        ex('Agachamento búlgaro', 'https://www.youtube.com/shorts/9p5e2BSvoLs', 3, '10 por perna', 'Pé de trás numa cadeira, desce com a perna da frente.'),
-        ex('Ponte de glúteo com uma perna', 'https://www.youtube.com/watch?v=3NXv0Nany-Q', 3, '12 por perna', 'Uma perna esticada no ar, sobe o quadril com a outra.'),
-        ex('Panturrilha com uma perna', yt('single+leg+calf+raise'), 3, '15 por perna', 'Apoie a mão na parede para equilíbrio.'),
-      ]},
-      { title: 'Core', rest: '30–45 s entre séries', items: [
-        ex('Recolhimento lateral sobre obstáculo', yt('seated+side+to+side+knee+tucks+over+obstacle'), 3, '8 por lado', 'Joelhos ao centro, estica as pernas por fora de cada garrafa.'),
-        ex('Limpador de pernas sentado', yt('seated+leg+circles+over+obstacle+abs'), 3, '8 por lado', 'Pernas retas fazem um arco por cima das garrafas.'),
-        ex('Toque no pé com perna alternada', yt('seated+alternating+toe+touch+abs'), 3, '10 por lado', 'Uma perna reta sobe e as duas mãos tocam o pé.'),
-        ex('Prancha', 'https://www.youtube.com/watch?v=ASdvN_XEl_c', 3, '45 s', 'Termine com o abdômen bem firme.'),
-      ]},
-    ],
-  },
-};
-
-// getDay(): 0 = domingo
-const WEEK = [
-  { day: 'Domingo', kind: 'rest' },
-  { day: 'Segunda', kind: 'workout', id: 'A' },
-  { day: 'Terça', kind: 'boxe' },
-  { day: 'Quarta', kind: 'workout', id: 'B' },
-  { day: 'Quinta', kind: 'boxe' },
-  { day: 'Sexta', kind: 'workout', id: 'C' },
-  { day: 'Sábado', kind: 'rest' },
-];
+// Loaded from treinos.json. WEEK follows getDay(): index 0 = domingo.
+let WORKOUTS;
+let WEEK;
 const WEEK_ORDER = [1, 2, 3, 4, 5, 6, 0];
 
 const KEY = 'treino-app-v1';
@@ -433,10 +339,24 @@ app.addEventListener('click', (ev) => {
   else if (act === 'home') showHome();
   else if (act === 'set') tapSet(b.dataset.key, Number(b.dataset.i));
   else if (act === 'end') endWorkout();
+  else if (act === 'reload') location.reload();
 });
 
-if (state.active && !WORKOUTS[state.active.id]) state.active = null;
-state.active ? showWorkout() : showHome();
+async function init() {
+  try {
+    const res = await fetch('./treinos.json');
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    ({ week: WEEK, workouts: WORKOUTS } = await res.json());
+  } catch (err) {
+    console.error('treinos.json:', err);
+    app.innerHTML = '<div class="wrap"><h1>Treino</h1><div class="card today"><h2>Não foi possível carregar os treinos</h2>' +
+      '<p>' + esc(err.message) + '</p><button class="big-btn" data-act="reload">Tentar de novo</button></div></div>';
+    return;
+  }
+  if (state.active && !WORKOUTS[state.active.id]) state.active = null;
+  state.active ? showWorkout() : showHome();
+}
+init();
 
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('./sw.js').catch(() => {});

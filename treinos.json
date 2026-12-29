@@ -1,0 +1,134 @@
+{
+  "week": [
+    {"day":"Domingo","kind":"rest"},
+    {"day":"Segunda","kind":"workout","id":"A"},
+    {"day":"Terça","kind":"boxe"},
+    {"day":"Quarta","kind":"workout","id":"B"},
+    {"day":"Quinta","kind":"boxe"},
+    {"day":"Sexta","kind":"workout","id":"C"},
+    {"day":"Sábado","kind":"rest"}
+  ],
+  "workouts": {
+    "A": {
+      "name": "Treino A",
+      "day": "Segunda",
+      "focus": "Empurrar + pernas + core",
+      "sections": [
+        {
+          "title": "Aquecimento",
+          "rest": "2 voltas, sem pausa",
+          "items": [
+            {"name":"Corrida com joelhos altos","url":"https://www.youtube.com/results?search_query=high+knees+exercise","sets":2,"reps":"40 s","how":"Coxa até a linha do quadril, braços bombeando."},
+            {"name":"Agachamento abre e fecha","url":"https://www.youtube.com/results?search_query=squat+jacks+exercise","sets":2,"reps":"40 s","how":"Salta abrindo os pés e cai em agachamento médio."},
+            {"name":"Chutes frontais de perna estendida","url":"https://www.youtube.com/results?search_query=frankenstein+kicks+exercise","sets":2,"reps":"40 s","how":"Pequenos saltos chutando a perna reta à frente."}
+          ]
+        },
+        {
+          "title": "Força",
+          "rest": "60–90 s entre séries",
+          "items": [
+            {"name":"Flexão de braço","url":"https://www.youtube.com/watch?v=IODxDxX7oi4","sets":3,"reps":"8–12","how":"Corpo reto da cabeça aos calcanhares. Fez 12 em todas? Pés numa cadeira. Cansou antes de 8? Joelhos no chão."},
+            {"name":"Barra fixa","url":"https://www.youtube.com/watch?v=Y3ntNsIS2Q8","sets":3,"reps":"5–8","how":"Sem barra: remada deitado sob uma mesa firme.","alt":{"name":"remada invertida","url":"https://www.youtube.com/watch?v=GdyhjXlxE-U"}},
+            {"name":"Flexão aberta","url":"https://www.youtube.com/results?search_query=wide+push+up+tutorial","sets":3,"reps":"8–12","how":"Mãos bem além dos ombros, peito desce entre elas."},
+            {"name":"Flexão pike (em V)","url":"https://www.youtube.com/watch?v=x7_I5SUAd00","sets":3,"reps":"8–10","how":"Quadril alto, cabeça desce entre as mãos."},
+            {"name":"Mergulho no banco","url":"https://www.youtube.com/watch?v=l41SoWZiowI","sets":3,"reps":"8–12","how":"Mãos num banco ou cadeira firme atrás de você."},
+            {"name":"Agachamento livre","url":"https://www.youtube.com/watch?v=xqvCmoLULNY","sets":3,"reps":"15–20","how":"Coxa paralela ao chão, peso nos calcanhares."},
+            {"name":"Avanço (afundo)","url":"https://www.youtube.com/watch?v=wrwwXE_x-pQ","sets":3,"reps":"10–12 por perna","how":"Joelho da frente sobre o tornozelo, tronco reto."},
+            {"name":"Ponte de glúteo","url":"https://www.youtube.com/watch?v=wPM8icPu6H8","sets":3,"reps":"15–20","how":"Deitado, sobe o quadril e aperta o glúteo no alto."}
+          ]
+        },
+        {
+          "title": "Core",
+          "rest": "30–45 s entre séries",
+          "items": [
+            {"name":"Elevação de pernas sentado","url":"https://www.youtube.com/results?search_query=seated+leg+raises+abs","sets":3,"reps":"10–15","how":"Mãos no chão atrás, pernas retas sobem em V."},
+            {"name":"Recolhimento e extensão","url":"https://www.youtube.com/results?search_query=seated+in+and+outs+abs","sets":3,"reps":"12–15","how":"Joelhos ao peito e estica, pés sem tocar o chão."},
+            {"name":"Prancha","url":"https://www.youtube.com/watch?v=ASdvN_XEl_c","sets":3,"reps":"30–45 s","how":"Antebraços no chão, quadril alinhado."}
+          ]
+        }
+      ]
+    },
+    "B": {
+      "name": "Treino B",
+      "day": "Quarta",
+      "focus": "Puxar + potência + abdômen",
+      "note": "Pernas cansadas do boxe? Troque os saltos por agachamento e avanço sem salto.",
+      "sections": [
+        {
+          "title": "Aquecimento",
+          "rest": "2 voltas, sem pausa",
+          "items": [
+            {"name":"Joelhos altos com mãos sob a perna","url":"https://www.youtube.com/results?search_query=high+knees+clap+under+leg","sets":2,"reps":"40 s","how":"Junta as mãos por baixo da coxa que sobe."},
+            {"name":"Joelhada frontal com puxada de braços","url":"https://www.youtube.com/results?search_query=standing+knee+drive+arms+pull+down+exercise","sets":2,"reps":"40 s","how":"Braços no alto descem até o joelho que sobe."},
+            {"name":"Oblíquo em pé cotovelo-joelho","url":"https://www.youtube.com/results?search_query=standing+oblique+crunch+elbow+to+knee","sets":2,"reps":"40 s","how":"Mãos na cabeça, joelho sobe pela lateral até o cotovelo."}
+          ]
+        },
+        {
+          "title": "Força",
+          "rest": "60–90 s entre séries",
+          "items": [
+            {"name":"Barra fixa","url":"https://www.youtube.com/watch?v=Y3ntNsIS2Q8","sets":3,"reps":"5–8","how":"Desce devagar, em 2–3 segundos.","alt":{"name":"remada invertida","url":"https://www.youtube.com/watch?v=GdyhjXlxE-U"}},
+            {"name":"Flexão fechada","url":"https://www.youtube.com/results?search_query=close+grip+push+up+tutorial","sets":3,"reps":"8–12","how":"Mãos próximas, cotovelos colados ao corpo."},
+            {"name":"Prancha para flexão","url":"https://www.youtube.com/watch?v=56vUOad6Irs","sets":3,"reps":"10","how":"Da prancha de antebraço sobe para as mãos, um braço por vez, e volta."},
+            {"name":"Extensão de tríceps no solo (sphinx)","url":"https://www.youtube.com/results?search_query=sphinx+push+up+triceps","sets":3,"reps":"8–10","how":"Antebraços no chão; empurra as palmas até esticar os braços."},
+            {"name":"Agachamento com salto","url":"https://www.youtube.com/results?search_query=jump+squat+tutorial","sets":3,"reps":"10–12","how":"Aterrissa suave e já desce para o próximo."},
+            {"name":"Afundo com salto","url":"https://www.youtube.com/results?search_query=jumping+lunges+tutorial","sets":3,"reps":"8 por perna","how":"Troca as pernas no ar, cai na ponta dos pés."},
+            {"name":"Agachamento sumô com toque no chão","url":"https://www.youtube.com/results?search_query=sumo+squat+floor+touch","sets":3,"reps":"15","how":"Base larga, uma mão toca o chão a cada descida, alternando."},
+            {"name":"Elevação de panturrilha","url":"https://www.youtube.com/watch?v=gwLzBJYoWlI","sets":3,"reps":"20","how":"Num degrau, desce o calcanhar e sobe na ponta."}
+          ]
+        },
+        {
+          "title": "Core",
+          "rest": "30–45 s entre séries",
+          "items": [
+            {"name":"Tesoura curta sentado","url":"https://www.youtube.com/results?search_query=seated+flutter+kicks","sets":3,"reps":"30","how":"Tronco inclinado, pernas retas batendo rápido sem tocar o chão."},
+            {"name":"Tesoura ampla sentado","url":"https://www.youtube.com/results?search_query=seated+scissor+kicks+abs","sets":3,"reps":"20","how":"Uma perna sobe quase a 90°, a outra desce, alternando."},
+            {"name":"Grupado oblíquo sentado","url":"https://www.youtube.com/results?search_query=seated+oblique+knee+tucks","sets":3,"reps":"12 por lado","how":"Joelhos ao peito com leve giro para um lado."},
+            {"name":"Russian twist","url":"https://www.youtube.com/watch?v=JyUqwkVpsi8","sets":3,"reps":"15 por lado","how":"Gira o tronco de um lado ao outro."}
+          ]
+        }
+      ]
+    },
+    "C": {
+      "name": "Treino C",
+      "day": "Sexta",
+      "focus": "Força unilateral + core rotacional",
+      "note": "Exercícios 12 e 13: use duas garrafas d'água em pé como obstáculo.",
+      "sections": [
+        {
+          "title": "Aquecimento",
+          "rest": "2 voltas, sem pausa",
+          "items": [
+            {"name":"Polichinelo","url":"https://www.youtube.com/results?search_query=jumping+jacks+tutorial","sets":2,"reps":"40 s","how":""},
+            {"name":"Corrida com joelhos altos","url":"https://www.youtube.com/results?search_query=high+knees+exercise","sets":2,"reps":"40 s","how":""},
+            {"name":"Agachamento abre e fecha","url":"https://www.youtube.com/results?search_query=squat+jacks+exercise","sets":2,"reps":"40 s","how":""}
+          ]
+        },
+        {
+          "title": "Força",
+          "rest": "60–90 s entre séries",
+          "items": [
+            {"name":"Flexão de braço","url":"https://www.youtube.com/watch?v=IODxDxX7oi4","sets":3,"reps":"8–12","how":"Tente descer em 3 segundos."},
+            {"name":"Barra fixa","url":"https://www.youtube.com/watch?v=Y3ntNsIS2Q8","sets":3,"reps":"5–8","how":"Mesma variação de segunda e quarta.","alt":{"name":"remada invertida","url":"https://www.youtube.com/watch?v=GdyhjXlxE-U"}},
+            {"name":"Flexão pike (em V)","url":"https://www.youtube.com/watch?v=x7_I5SUAd00","sets":3,"reps":"8–10","how":"Quadril alto, cabeça entre as mãos."},
+            {"name":"Mergulho no banco","url":"https://www.youtube.com/watch?v=l41SoWZiowI","sets":3,"reps":"8–12","how":"Ombros longe das orelhas."},
+            {"name":"Flexão sobre os punhos fechados","url":"https://www.youtube.com/results?search_query=knuckle+push+up+tutorial","sets":3,"reps":"8","how":"Nós dos dedos no chão, em cima de uma toalha."},
+            {"name":"Agachamento búlgaro","url":"https://www.youtube.com/shorts/9p5e2BSvoLs","sets":3,"reps":"10 por perna","how":"Pé de trás numa cadeira, desce com a perna da frente."},
+            {"name":"Ponte de glúteo com uma perna","url":"https://www.youtube.com/watch?v=3NXv0Nany-Q","sets":3,"reps":"12 por perna","how":"Uma perna esticada no ar, sobe o quadril com a outra."},
+            {"name":"Panturrilha com uma perna","url":"https://www.youtube.com/results?search_query=single+leg+calf+raise","sets":3,"reps":"15 por perna","how":"Apoie a mão na parede para equilíbrio."}
+          ]
+        },
+        {
+          "title": "Core",
+          "rest": "30–45 s entre séries",
+          "items": [
+            {"name":"Recolhimento lateral sobre obstáculo","url":"https://www.youtube.com/results?search_query=seated+side+to+side+knee+tucks+over+obstacle","sets":3,"reps":"8 por lado","how":"Joelhos ao centro, estica as pernas por fora de cada garrafa."},
+            {"name":"Limpador de pernas sentado","url":"https://www.youtube.com/results?search_query=seated+leg+circles+over+obstacle+abs","sets":3,"reps":"8 por lado","how":"Pernas retas fazem um arco por cima das garrafas."},
+            {"name":"Toque no pé com perna alternada","url":"https://www.youtube.com/results?search_query=seated+alternating+toe+touch+abs","sets":3,"reps":"10 por lado","how":"Uma perna reta sobe e as duas mãos tocam o pé."},
+            {"name":"Prancha","url":"https://www.youtube.com/watch?v=ASdvN_XEl_c","sets":3,"reps":"45 s","how":"Termine com o abdômen bem firme."}
+          ]
+        }
+      ]
+    }
+  }
+}
