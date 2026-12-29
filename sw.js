@@ -4,6 +4,7 @@ const CACHE = 'treino-v1';
 const FILES = [
   './',
   './index.html',
+  './treinos.json',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
